@@ -1,2 +1,19 @@
-# chess-movement-icons
-Chess pieces that show how they move. SVG and PNG icons, reversible pawns and a Lichess user style.
+# BoardSense Pieces
+![Both colors, king through pawn](Preview.png)
+
+Movement-based chess symbols by BribeFromTheHive. The king is the target. The queen combines the rook’s straight rays and the bishop’s diagonals. The knight bends at the joint. Pawn tips point toward captures.
+
+## Files
+- svg/ contains 12 transparent vector pieces. File names use the side and piece, e.g. wN for the white knight.
+- PNG/ contains matching 256 × 256 images.
+- flipped/ contains replacement pawns for Black at the bottom.
+
+## Orientation
+Use svg/ when White is below. When Black is below, swap only wP and bP for the same names under flipped/. If the renderer already rotates the artwork, avoid a second rotation. Render full-square images without padding for the sliding pieces.
+
+## Lichess on the web
+BoardSense.user.css is an experimental, self-contained stylesheet for the 2D Chessground board. It contains no executable script or remote image requests. It relies on the board’s orientation class and preserves the transforms used to position pieces.
+
+On iPhone, enable Userscripts for Safari, place the CSS file in its selected scripts directory and allow access to lichess.org. Refresh a Lichess analysis board, then flip it to check the pawn tips face the opposing side. Disable the style to restore your usual set. The native Lichess app does not load Safari styles.
+
+No public reuse license has been selected.
