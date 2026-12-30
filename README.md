@@ -1,4 +1,17 @@
 # BoardSense Pieces
+
+## [V2](v2) · New
+
+![V2 kings, queens and complete set](v2/Preview.png)
+
+The red target marks the king. The queen has an open ring, the rook a square and the bishop an X. The knight has a pair of eyes and four forked bones. The pawn’s triangle points forward and its spikes point toward captures.
+
+[SVG](v2/svg) · [PNG](v2/PNG) · [Flipped pawns](v2/flipped) · [Lichess user style](v2/BoardSense.user.css)
+
+Choose one stylesheet at a time. The orientation instructions below apply to both sets within their respective folders.
+
+## Original · Old
+
 ![Both colors, king through pawn](Preview.png)
 
 Movement-based chess symbols by BribeFromTheHive. The king is the target. The queen combines the rook’s straight rays and the bishop’s diagonals. The knight bends at the joint. Pawn tips point toward captures.
