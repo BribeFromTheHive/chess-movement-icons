@@ -2,9 +2,11 @@
 
 ## [V2](v2) · New
 
+Version 2.2 uses uniform 1.6-unit outlines on a 64-unit grid. White pieces have black strokes and black pieces have white strokes.
+
 ![V2 kings, queens and complete set](v2/Preview.png)
 
-The red target marks the king. The queen has an open ring, the rook a square and the bishop an X. The knight has a pair of eyes and four forked bones. The pawn’s triangle points forward and its spikes point toward captures.
+The red target marks the king. The queen has an open ring, the rook a square and the bishop an X. The knight has an upright checkmark and four forked bones. The pawn’s triangle points forward and its spikes point toward captures.
 
 [SVG](v2/svg) · [PNG](v2/PNG) · [Flipped pawns](v2/flipped) · [Lichess user style](v2/BoardSense.user.css)
 
