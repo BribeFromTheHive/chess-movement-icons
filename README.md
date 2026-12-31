@@ -4,7 +4,7 @@
 
 ![White and black kings, queens, rooks, bishops, knights and pawns](v3/Preview.png)
 
-V3.1 uses short arrows for kings, pawns and knights. Longer arrows show the sliding moves of queens, rooks and bishops.
+V3.2 uses 0.5-unit outlines on a 64-unit grid, with 2-unit inner symbols. It uses short arrows for kings, pawns and knights. Longer arrows show the sliding moves of queens, rooks and bishops.
 
 These static pieces show every movement direction regardless of the position. The knight’s slashed squares show the two steps it jumps over. Each triangular tip marks a landing direction. The queen has a hollow five-point star. The pawn shows both diagonal captures and the starting double step.
 
