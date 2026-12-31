@@ -1,6 +1,14 @@
 # BoardSense Pieces
 
-## [V2](v2) · New
+## [V3](v3) · Fully expanded
+
+![White and black kings, queens, rooks, bishops, knights and pawns](v3/Preview.png)
+
+These static pieces show every movement direction regardless of the position. The knight’s slashed squares show the two steps it jumps over. Each triangular tip marks a landing direction. The queen has a hollow five-point star. The pawn shows both diagonal captures and the starting double step.
+
+[SVG](v3/svg) · [PNG](v3/PNG) · [Flipped pawns](v3/flipped) · [Lichess user style](v3/BoardSense.user.css)
+
+## [V2](v2)
 
 Version 2.2 uses uniform 1.6-unit outlines on a 64-unit grid. White pieces have black strokes and black pieces have white strokes.
 
@@ -10,7 +18,7 @@ The red target marks the king. The queen has an open ring, the rook a square and
 
 [SVG](v2/svg) · [PNG](v2/PNG) · [Flipped pawns](v2/flipped) · [Lichess user style](v2/BoardSense.user.css)
 
-Choose one stylesheet at a time. The orientation instructions below apply to both sets within their respective folders.
+Choose one stylesheet at a time. The orientation instructions below apply to all sets within their respective folders.
 
 ## Original · Old
 
