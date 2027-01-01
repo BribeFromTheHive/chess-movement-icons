@@ -1,5 +1,15 @@
 # BoardSense Pieces
 
+## [V4](v4) · Orbital queen
+
+![V4 white and black pieces](v4/Preview.png)
+
+The larger circles span half a square. Four intersecting orbits mark the queen, and eight fine spokes surround the king’s red center. The knight has two curved cells per arm with a tip for each landing direction. The inner symbols use 1.45-unit strokes on a 64-unit grid.
+
+Static pawns include the double-step chevron and both diagonal arrows in either orientation. On the live BoardSense board the chevron follows double-step availability.
+
+[SVG](v4/svg) · [PNG](v4/PNG) · [Flipped pawns](v4/flipped) · [Lichess user style](v4/BoardSense.user.css)
+
 ## [V3](v3) · Fully expanded
 
 ![White and black kings, queens, rooks, bishops, knights and pawns](v3/Preview.png)
